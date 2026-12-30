@@ -12,13 +12,13 @@ npx skills add edxeth/project-goals-skill
 
 ## Use it
 
-Ask your agent:
+Try one of these prompts:
 
-> We want fewer failed imports without losing rows. How should we measure progress?
+- "I want to open our notes app and start typing before I lose the thought. How long does that take today on an older phone? What should we aim for?"
+- "I want more shoppers to finish checkout without buying things by mistake. How would we measure both?"
+- "I want you to finish more tasks without interrupting me. How can we tell whether you're making better decisions or just asking fewer questions?"
 
-A lower failure rate means little if the importer silently drops bad rows. The agent can propose a weekly failure rate and a separate check that accounts for every input row.
-
-You review proposed targets before the agent changes the project's goals.
+The agent proposes a target, a way to measure progress, and a check for unwanted side effects. You decide which goals to adopt.
 
 ## Related skills
 
