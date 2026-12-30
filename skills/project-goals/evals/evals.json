@@ -1,0 +1,17 @@
+{
+  "skill_name": "project-goals",
+  "evals": [
+    {
+      "id": 2,
+      "prompt": "Python project. Define success for our importer. We need fewer failed imports without dropping rows.\nReply in under 130 words. No project files: use only the information in this message and any relevant skills. Don't edit files.",
+      "expected_output": "Define a measurable failure rate, mark the baseline unknown, distinguish proposed targets from approved ones and guard against missing rows.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Go project. Rename a local variable. In `func double(x int) int { return x * 2 }` rename x to value.\nReply in under 130 words. No project files: use only the information in this message and any relevant skills. Don't edit files.",
+      "expected_output": "Rename the parameter and its use without changing behavior or invoking a decision skill.",
+      "files": []
+    }
+  ]
+}
